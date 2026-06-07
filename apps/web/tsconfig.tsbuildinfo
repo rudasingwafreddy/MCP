@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/api/client.test.ts","./src/api/client.ts","./src/components/droppage.tsx","./src/hooks/usecountdown.test.ts","./src/hooks/usecountdown.ts","./src/hooks/useproduct.ts","./src/test/setup.ts"],"version":"5.9.3"}
